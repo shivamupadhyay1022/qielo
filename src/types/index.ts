@@ -41,3 +41,6 @@ export interface Task {
 }
 
 export type NavigationTab = 'dashboard' | 'hrms' | 'ppm' | 'crm' | 'profile';
+
+// Re-export HRMS types
+export * from './hrms';
